@@ -5,4 +5,17 @@
 2. After registration, a user that forgets his/her password can RESET the password using the Reset Password function found in the USERS API. An email containing the new password will be sent to the users registered email address.  
 3. The user can also change the system generated password into his/her own choice. This can be done by the using the Change Password function in the USERS API.
 
+### Access Rights
+Special users are divided into four access right levels : 
+* 1- Property Custodians
+* 2- Managers
+* 3- MIS 
+* 4- Application Admin
 
+Note : A regular employee wont have any special access rights.
+
+Once a user have successfully logged in, the application must retrieve the access rights accorded to that user  via a call to the GET ACCESS RIGHT call. 
+
+### Fix Assets
+
+### Asset Assignments
