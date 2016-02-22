@@ -17,5 +17,8 @@ Note : A regular employee wont have any special access rights.
 Once a user have successfully logged in, the application must retrieve the access rights accorded to that user  via a call to the GET ACCESS RIGHT call. 
 
 ### Fix Assets
+Supported Fix Asset process can be found on the [ASSET API](https://github.com/GruMP-y/FASTWS/wiki/I.3-Assets-API)page.
+
+Aside from several GET request supported by FASTWS, the only other operation is the Add Asset function. Furthermore, add asset function can only be performed by the **Property Custodian **group.
 
 ### Asset Assignments
