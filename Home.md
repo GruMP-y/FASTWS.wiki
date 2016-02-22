@@ -6,4 +6,4 @@ This wiki will contain information on how to use FASTWS. API definitions and its
 ***
 
 Contributors:
-@trashvin
+[@trashvin](https://github.com/trashvin)
