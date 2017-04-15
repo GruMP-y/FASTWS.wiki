@@ -7,10 +7,13 @@ An overview of FASTWS is discussed on sections below. A more detailed descriptio
 
 ### Access Rights
 Special users are divided into four access right levels : 
-* 1- Property Custodians
-* 2- Managers
-* 3- MIS 
-* 4- Application Admin
+
+| Identifier | Rights |
+|------------|--------|
+|1|Property Custodians|
+|2|Managers|
+|3|MIS |
+|4|Application Admin|
 
 Note : A regular employee wont have any special access rights.
 
